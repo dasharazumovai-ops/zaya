@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ЛОР доктор Зайцев</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marck+Script&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<!--
+  МЕДИА: в файле js/main.js объект MEDIA. Ключ равен data-media блока. Значение: ссылка на mp4/webm/gif/png/jpg или data: URI.
+  Ключи: logo, hero-portrait, card-1..card-6, about-1..about-3, gallery-1..gallery-5, anim-1..anim-3, slot-a..slot-c, doc-zaytsev, doc-bugaeva, doc-goryacheva, lic-1..lic-3
+  Жёлтым (mark.todo) отмечено то, что нужно уточнить у клиники до публикации.
+-->
+</head>
+<body>
+<div class="frame">
+<header class="top" id="topbar"><div class="in">
+  <a class="logo" href="#top" data-media="logo"><b>ЛОР</b><span>клиника</span><em>Доктора Зайцева</em></a>
+  <nav id="menu" aria-label="Разделы"><ul>
+    <li><a href="#about">О докторе</a></li><li><a href="#conditions">Что лечим</a></li><li><a href="#journey">Путь пациента</a></li><li><a href="#team">Врачи</a></li><li><a href="prices.html">Цены</a></li><li><a href="#contacts">Контакты</a></li>
+  </ul></nav>
+  <div class="soc" aria-label="Соцсети">
+    <a href="https://www.youtube.com/@lormoscow" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    <a href="https://vk.com/lormoscow" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009ZM6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></svg></a>
+    <a href="https://t.me/lor_klinika_zaytseva" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+  </div>
+  <a class="btn warm hbook" href="#book">Записаться</a>
+  <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<div class="hero" id="top">
+  <div class="hgrid">
+    <div>
+      <p class="hname">Лор Клиника Доктора Зайцева</p>
+      <h1>Болит нос, горло или уши? <span>С вниманием к каждому, с заботой о каждом</span></h1>
+      <p class="lead">Приём взрослых и детей. Осмотр, диагностика и лечение заболеваний уха, горла и носа в одной специализированной клинике.</p>
+      <ul class="feat"><li><a href="#conditions">боль в горле</a></li><li><a href="#conditions">заложенность носа</a></li><li><a href="#conditions">гайморит</a></li><li><a href="#conditions">заложенность уха</a></li><li><a href="#conditions">тонзиллит</a></li><li><a href="#conditions" class="more">смотреть ещё →</a></li></ul>
+    </div>
+      <div class="cutwrap">
+
+        <div class="cut" data-media="hero-portrait" role="img" aria-label="Фото доктора Зайцева"><div><div class="mono">ВМЗ</div><small>Место для фото доктора без фона</small></div></div>
+        <div class="fcard a"><div class="av" data-media="hero-portrait"></div><div><b>Зайцев В. М.</b><small>ЛОР-врач · руководитель клиники</small></div></div>
+        <div class="fcard b"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg></div><div><b>Криотерапия</b><small>Особая услуга клиники</small></div></div>
+    </div>
+        <div class="infocard">
+        <a class="irow" href="tel:+74956424525"><i><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 1.5a11 11 0 0 0 5.5 5.5L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></i><span><small>Телефон</small><b>+7 (495) 642-45-25</b></span></a>
+        <div class="irow"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Адрес</small><b>5-й Монетчиковский переулок, 14</b><em>4 минуты пешком от метро «Павелецкая»</em></span></div>
+        <div class="irow"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><small>Часы работы</small><b class="open" id="open">Ежедневно с 09:00 до 21:00</b></span></div>
+      </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 C260 10 520 0 760 40 S1240 110 1440 30 L1440 120 L0 120Z"/></svg>
+</div>
+
+<section id="urgent" class="urg">
+  <div class="wrap urgbox">
+    <div class="urgtxt">
+      <p class="eyebrow"><span class="pulse"></span>Если болит</p>
+      <h2>Не ждите, пока <span style="font-family:var(--script);font-weight:400;color:#ffb347">пройдёт само</span></h2>
+      <p>Сильная боль в горле или ухе, температура, нос не дышит: приходите не по плану, а как можно скорее. Позвоните, и администратор подскажет ближайшее время.</p>
+      <p class="urgnote">Если трудно дышать или состояние резко ухудшается, звоните в скорую: 103 или 112.</p>
+    </div>
+    <div class="urgact">
+      <a class="urgph" href="tel:+74956424525">+7 (495) 642-45-25</a>
+      <span>Ежедневно с 9:00 до 21:00</span>
+      <a class="urglink" id="urglink" href="#book">или оставьте срочную заявку</a>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="in">
+    <div class="title"><h2>Ваш <span>ЛОР-врач</span> для всей семьи</h2></div>
+    <p class="lede">Специализированная ЛОР-клиника в центре Москвы. Врачи с многолетним опытом практики постоянно повышают квалификацию. Доктор слушает вас внимательно, и обычно ему хватает нескольких минут, чтобы понять, что делать.</p>
+    <div class="stats">
+      <div class="stat"><b>26 лет</b><span>стаж доктора Зайцева</span></div>
+      <div class="stat"><b>3 врача</b><span>включая детского ЛОР-врача</span></div>
+      <div class="stat"><b>9 до 21</b><span>ежедневно, без выходных</span></div>
+      <div class="stat"><b>4 минуты</b><span>пешком от метро «Павелецкая»</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="advantages" style="padding-top:0">
+  <div class="in">
+    <a class="adv-img" href="#book"><img src="assets/advantages.jpg" width="1800" height="618" loading="lazy" alt="Преимущества клиники: высокопрофессиональное оборудование, 4 минуты пешком от станции метро Павелецкая, ЛОР профессионализм, все цены прозрачны, эффективные методики лечения. Записаться на приём"></a>
+    <div class="adv-list"><h2>Преимущества клиники</h2><ul><li>Высокопрофессиональное оборудование</li><li>4 минуты пешком от станции метро Павелецкая</li><li>ЛОР профессионализм</li><li>Все цены прозрачны</li><li>Эффективные методики лечения</li></ul><a class="btn ghostw" href="#book">Записаться на приём</a></div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="in zz">
+    <div class="picgrid zl">
+      <div class="pic tall" data-media="about-1"><span>Портрет доктора<small>about-1 · вертикальное фото</small></span></div>
+      <div class="pic" data-media="about-2" style="--ar:1/1"><span>Доктор на приёме<small>about-2</small></span></div>
+      <div class="pic" data-media="about-3" style="--ar:1/1"><span>Видео или фото<small>about-3</small></span></div>
+    </div>
+    <div class="zr">
+      <p class="eyebrow">О докторе</p>
+      <h2>Владимир Михайлович <span class="script" style="color:var(--g2);font-size:1.15em">Зайцев</span></h2>
+      <p class="lede" style="text-align:left;margin-top:16px">Врач-оториноларинголог, кандидат медицинских наук, врач высшей категории. Потомственный врач. Практикует с 1999 года, учитель: профессор М. П. Николаев.</p>
+      <ul class="plain">
+        <li>Книга «Как защитить здоровье ушек, носика, горлышка»</li>
+        <li>Атлас «Хирургия среднего уха»</li>
+        <li>Научные статьи и патент (раздел «О докторе» на dr-zaytsev.ru)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="video" style="padding-top:0">
+  <div class="in">
+    <div class="title"><h2>Клиника <span>на ТВ</span></h2></div>
+    <p class="lede">ТВЦ, «Включи настроение», эфир от 23 января 2019 года.</p>
+    <div class="video"><iframe src="https://www.youtube.com/embed/oHZU0BVfzGo" title="ТВЦ, Включи настроение: Продукты для слуха" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <p class="cnote"><a href="https://www.youtube.com/watch?v=oHZU0BVfzGo" target="_blank" rel="noopener">Смотреть на YouTube</a></p>
+    <p class="channels"><a class="btn line" href="https://www.youtube.com/@lormoscow" target="_blank" rel="noopener">YouTube</a><a class="btn line" href="https://rutube.ru/channel/5407449/" target="_blank" rel="noopener">Rutube</a><a class="btn line" href="https://www.tiktok.com/@lor_vrach_zaytsev" target="_blank" rel="noopener">TikTok</a></p>
+  </div>
+</section>
+
+<section id="choice" class="tint">
+  <div class="in">
+    <div class="title"><h2>Что делать, когда заболело <span>ухо, горло или нос</span></h2></div>
+    <p class="lede">У вас всего четыре варианта. Три из них не работают.</p>
+    <div class="opts">
+      <div class="opt no"><span class="tag">Вариант 1</span><h3>Не лечиться</h3><p>Само не пройдёт. Или пройдёт и вернётся уже хроническим.</p></div>
+      <div class="opt no"><span class="tag">Вариант 2</span><h3>Народные средства</h3><p>Время уходит, а причина остаётся на месте.</p></div>
+      <div class="opt no"><span class="tag">Вариант 3</span><h3>Лекарства из аптеки наугад</h3><p>Подбор вслепую. Часто не то и не так.</p></div>
+      <div class="opt yes"><span class="tag">Вариант 4</span><h3>Прийти к профессионалу</h3><p>Как к электрику или юристу: точный ответ, быстрый результат, без экспериментов на вас.</p></div>
+    </div>
+    <p class="pull">Искусственный интеллект не лечит. Он даёт информацию. Лечит врач.</p>
+  </div>
+</section>
+
+<section id="checkup">
+  <div class="in zz flip">
+    <div class="zl">
+      <p class="eyebrow">Для спокойствия</p>
+      <h2>Придите на осмотр, <span class="script" style="color:var(--g2);font-size:1.15em">даже если ничего не болит</span></h2>
+      <p class="lede" style="text-align:left;margin-top:16px">Слух, нос и горло лучше проверять до того, как они о себе напомнят. Врач осмотрит, подберёт нужную диагностику и расскажет о состоянии здоровья.</p>
+    </div>
+    <ul class="tests zr" aria-label="Какая диагностика есть в клинике">
+      <li><i></i>Эндоскопия носа, носоглотки, уха и гортани</li>
+      <li><i></i>Аудиометрия: проверка слуха</li>
+      <li><i></i>Тимпанометрия: состояние барабанной перепонки</li>
+      <li><i></i>Синуссканирование без лучевой нагрузки</li>
+      <li><i></i>Бактериологический посев</li>
+    </ul>
+  </div>
+</section>
+
+<section id="booking" class="bk">
+  <div class="wrap bkgrid">
+    <div class="bktxt">
+      <p class="eyebrow">Запись на приём</p>
+      <h2>Первый шаг к <span style="font-family:var(--script);font-weight:400;color:var(--g2)">лёгкому дыханию</span></h2>
+      <p>Оставьте имя и телефон. Даже если нужен просто осмотр: врач посмотрит и скажет, есть ли повод лечиться.</p>
+      <p class="bkph"><a href="tel:+74956424525">+7 (495) 642-45-25</a></p>
+    </div>
+    <form class="form" id="book" novalidate>
+      <h3>Запишитесь на <span>приём</span></h3>
+      <label for="n">Имя *</label><input id="n" type="text" autocomplete="name">
+      <div class="err" id="en"></div>
+      <label for="p">Телефон *</label><input id="p" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" inputmode="tel">
+      <div class="err" id="ep"></div>
+      <label for="c">Что беспокоит</label><textarea id="c" placeholder="Например: заложенность уха, боль в горле"></textarea>
+      <label class="chk"><input id="urg" type="checkbox"><span>Мне нужно срочно (болит)</span></label>
+      <label class="chk"><input id="ok" type="checkbox"><span><a href="documents.html#pdconsent" target="_blank" rel="noopener" style="text-decoration:underline">Согласен на обработку персональных данных</a>. Заявка уходит через мессенджер, который вы выберете.</span></label>
+      <div class="err" id="eo"></div>
+      <button class="btn" type="submit">Подготовить заявку</button>
+      <div class="done" id="done" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section id="journey" class="tint">
+  <div class="in">
+    <div class="title"><h2>Путь пациента: <span>от звонка до плана лечения</span></h2></div>
+    <p class="lede">Прокрутите вниз, и линия проведёт вас по всем шагам.</p>
+    <div class="journey" id="jbox">
+      <svg id="jsvg" aria-hidden="true"></svg>
+      <div class="jstep"><h3>Запись</h3><p>Заполните форму вверху страницы или позвоните: +7 (495) 642-45-25. Запишитесь на первичный приём онлайн и получите скидку на курс лечения, условия уточняйте у клиники.</p></div>
+      <div class="jstep"><h3>Разговор с доктором</h3><p>Доктор внимательно выслушивает вас. Обычно ему достаточно нескольких минут, чтобы понять, что делать.</p></div>
+      <div class="jstep"><h3>Осмотр и диагностика</h3><p>Эндоскопия и нужные обследования прямо в клинике. Ставим верный диагноз для дальнейшего лечения.</p></div>
+      <div class="jstep"><h3>План лечения</h3><p>Готовый маршрут лечения подстраивается под ваш возраст, пол, сопутствующие болезни и тяжесть состояния.</p></div>
+      <div class="jstep"><h3>Курс лечения</h3><p>Авторские методики и схемы лечения клиники. Вы знаете, что делать дальше.</p><small>Всё это в одной клинике, в 4 минутах от метро</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="in">
+    <div class="title"><p class="eyebrow">Наши услуги</p><h2>Популярные <span>услуги</span></h2></div>
+    <div class="svc-wrap">
+      <button class="arrow l" id="prev" type="button" aria-label="Назад">&#8249;</button>
+      <button class="arrow r" id="next" type="button" aria-label="Вперёд">&#8250;</button>
+      <div class="svc-track" id="track">
+        <div class="svc"><div class="pic" data-media="card-1"><span>Фото или анимация<small>card-1</small></span></div><div class="bar"><div><b>Глотка</b><small>Смазывание глотки, криотерапия миндалин, тонзиллита, фарингита</small></div></div></div>
+        <div class="svc"><div class="pic" data-media="card-2"><span>Фото или анимация<small>card-2</small></span></div><div class="bar"><div><b>Заболевания уха</b><small>Туалет наружного и среднего уха, удаление серной пробки</small></div></div></div>
+        <div class="svc"><div class="pic" data-media="card-3"><span>Фото или анимация<small>card-3</small></span></div><div class="bar"><div><b>ЛОР операции</b><small>Удаление аденоидов, криохирургия фарингита, лазерная вазотомия носовых раковин</small></div></div></div>
+        <div class="svc"><div class="pic" data-media="card-4"><span>Фото или анимация<small>card-4</small></span></div><div class="bar"><div><b>Полость носа</b><small>Туалет полости носа, криотерапия носа и ринита</small></div></div></div>
+        <div class="svc"><div class="pic" data-media="card-5"><span>Фото или анимация<small>card-5</small></span></div><div class="bar"><div><b>Диагностика</b><small>Эндоскопия, аудиометрия, тимпанометрия, синуссканирование</small></div></div></div>
+        <div class="svc"><div class="pic" data-media="card-6"><span>Фото или анимация<small>card-6</small></span></div><div class="bar"><div><b>Приём детей</b><small>Детский ЛОР-врач в клинике</small></div></div></div>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </div>
+    <div class="finder">
+      <label for="q">Что вас беспокоит?</label>
+      <input id="q" type="text" placeholder="Например: заложенность, горло, слух" autocomplete="off">
+      <div class="res" id="res" aria-live="polite"></div>
+      <p class="hint">Нажмите на состояние, и оно подставится в форму записи.</p>
+    </div>
+  </div>
+</section>
+
+<section id="conditions">
+  <div class="in">
+    <div class="title"><p class="eyebrow">Что мы лечим</p><h2>Основные состояния <span>и заболевания</span></h2></div>
+    <div class="cgrid">
+      <div class="cgrp"><h3><i><svg viewBox="0 0 24 24"><path d="M12 3c-2 4-5 7-5 11a5 5 0 0 0 10 0c0-4-3-7-5-11z"/></svg></i>Нос</h3><ul><li>гайморит</li><li>риносинусит</li><li>синусит</li><li>затруднение носового дыхания</li><li>вазомоторный ринит</li><li>искривление перегородки носа</li><li>стекание слизи по носоглотке</li><li>аденоиды</li></ul></div>
+      <div class="cgrp"><h3><i><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM9 13v7M15 13v7"/></svg></i>Горло</h3><ul><li>тонзиллит</li><li>фарингит</li><li>боль в горле</li></ul></div>
+      <div class="cgrp"><h3><i><svg viewBox="0 0 24 24"><path d="M8 10a4 4 0 0 1 8 0c0 3-3 3-3 6a2 2 0 0 1-4 0"/></svg></i>Уши</h3><ul><li>заложенность уха</li><li>снижение слуха</li><li>тугоухость</li><li>сенсоневральная тугоухость</li><li>грибковый отит</li><li>отомикоз</li></ul></div>
+    </div>
+    <p class="cnote">Имеются противопоказания. Необходима консультация специалиста.</p>
+  </div>
+</section>
+
+<section id="cryo" class="tint">
+  <div class="in cryobox">
+    <div class="cryotxt">
+      <p class="eyebrow">Особая услуга</p>
+      <h2>Крио-методы <span>лечения</span></h2>
+      <p>Новые способы лечения ЛОР заболеваний.</p>
+      <ul class="feat cryolist"><li>криотерапия</li><li>криохирургия</li><li>криостимуляция</li></ul>
+    </div>
+    <div class="slot cryoslot"><div class="media" data-media="cryo-anim">Анимация: как работает криотерапия<small>cryo-anim</small></div></div>
+  </div>
+</section>
+
+<section id="abroad">
+  <div class="in">
+    <div class="title"><p class="eyebrow">Для приезжих</p><h2>Приезжаете из другого города <span>или страны?</span></h2>
+      <p class="abl">Мы рады пациентам из разных регионов России, ближнего и дальнего зарубежья. Всё просто: приехали, пролечились и уехали довольными, без долгой переписки и лишних звонков.</p></div>
+    <ol class="abgrid">
+      <li><i>1</i><h3>Напишите нам</h3><p>В WhatsApp или Telegram: даты приезда и что беспокоит.</p></li>
+      <li><i>2</i><h3>Согласуйте время</h3><p>Администратор подберёт удобное окно в вашем графике.</p></li>
+      <li><i>3</i><h3>Приезжайте на приём</h3><p>Осмотр и лечение у врача. Сколько визитов понадобится, скажет врач после осмотра.</p></li>
+      <li><i>4</i><h3>Возвращайтесь домой</h3><p>С понятным планом, что делать дальше.</p></li>
+    </ol>
+    <div class="abrow">
+      <div class="abmap"><b>Как добраться</b><p>Клиника: 5-й Монетчиковский переулок, 14, 4 минуты пешком от метро «Павелецкая». Аэроэкспресс из Домодедово идёт до Павелецкого вокзала (<a href="https://m.vk.ru/@aeroexpress-s-kakih-vokzalov-otpravlyautsya-aeroekspressy-v-stolichnye-a" target="_blank" rel="noopener">источник: Аэроэкспресс</a>).</p></div>
+      <div class="abmsg"><b>Напишите заранее</b><p><a class="abl2" href="https://wa.me/79263844004" target="_blank" rel="noopener">WhatsApp</a> <a class="abl2" href="https://t.me/+79263844004" target="_blank" rel="noopener">Telegram</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="explain" class="tint">
+  <div class="in">
+    <div class="title"><h2>Что происходит <span>внутри</span></h2></div>
+    <div class="anims">
+      <figure class="anim zl"><div class="media" data-media="anim-1">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Схема: слизь стекает из заполненной пазухи">
+          <path class="s-fill s-line" d="M60 50 Q150 5 240 50 Q265 110 215 150 Q150 175 85 150 Q35 110 60 50Z"/>
+          <path class="s-mucus" d="M72 105 Q150 125 228 105 Q222 142 212 146 Q150 168 88 146 Q76 140 72 105Z" opacity=".9"/>
+          <path class="s-line" d="M150 168 L150 205"/>
+          <g class="drip"><path class="s-mucus" d="M150 168 q-8 14 0 22 q8 -8 0 -22z"/></g>
+          <g class="drip" style="animation-delay:1.6s"><path class="s-mucus" d="M150 168 q-8 14 0 22 q8 -8 0 -22z"/></g>
+          <circle cx="118" cy="100" r="3" fill="var(--surface)"/><circle cx="170" cy="112" r="4" fill="var(--surface)"/>
+          <text class="s-txt" x="150" y="40" text-anchor="middle">пазуха</text>
+        </svg></div>
+        <figcaption class="cap"><h3>Пазуха и слизь</h3><p>Когда отток нарушен, секрет копится и стекает по носоглотке.</p></figcaption></figure>
+      <figure class="anim"><div class="media" data-media="anim-2">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Схема: звуковая волна идёт к барабанной перепонке и улитке">
+          <g fill="none" stroke="var(--teal)" stroke-width="3" stroke-linecap="round">
+            <path class="wv" d="M30 70 Q50 110 30 150"/><path class="wv" style="animation-delay:.8s" d="M30 70 Q50 110 30 150"/><path class="wv" style="animation-delay:1.6s" d="M30 70 Q50 110 30 150"/>
+          </g>
+          <path class="s-line" d="M120 40 Q112 110 120 180"/>
+          <g class="trem"><path class="s-acc" d="M120 60 L120 160"/></g>
+          <g class="trem" style="animation-delay:.1s"><rect class="s-fill s-line" x="150" y="98" width="46" height="14" rx="7"/></g>
+          <path class="s-line" d="M240 110 m-6 0 a6 6 0 1 1 12 0 a14 14 0 1 1 -28 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0"/>
+          <circle class="pls" cx="240" cy="110" r="4" fill="var(--g2)"/>
+          <text class="s-txt" x="120" y="200" text-anchor="middle">перепонка</text><text class="s-txt" x="240" y="200" text-anchor="middle">улитка</text>
+        </svg></div>
+        <figcaption class="cap"><h3>Путь звука</h3><p>Волна колеблет перепонку, косточки передают её во внутреннее ухо.</p></figcaption></figure>
+      <figure class="anim zr"><div class="media" data-media="anim-3">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Схема: жидкость поднимается из слуховой трубы в среднее ухо">
+          <clipPath id="c"><rect x="150" y="20" width="110" height="90" rx="30"/></clipPath>
+          <rect class="s-fill s-line" x="150" y="20" width="110" height="90" rx="30"/>
+          <path class="s-line" d="M160 110 L100 190 L70 190"/><path class="s-line" d="M190 110 L130 190"/>
+          <g clip-path="url(#c)"><rect class="s-mucus fill-up" x="152" y="62" width="106" height="60" opacity=".85"/></g>
+          <path class="s-acc pls" d="M40 190 q15 -12 30 0"/>
+          <text class="s-txt" x="205" y="50" text-anchor="middle">среднее ухо</text><text class="s-txt" x="100" y="208" text-anchor="middle">слуховая труба</text>
+        </svg></div>
+        <figcaption class="cap"><h3>Заложило ухо</h3><p>Если труба не открывается, давление падает, а жидкость поднимается.</p></figcaption></figure>
+    </div>
+    <div class="schemes">
+      <img src="assets/scheme-adenoids.jpg" width="631" height="726" loading="lazy" alt="Схема: аденоиды у ребёнка, подписаны носовой ход, аденоиды и глотка">
+      <img src="assets/scheme-endoscope.jpg" width="628" height="726" loading="lazy" alt="Схема: осмотр эндоскопом через нос, изображение выводится на экран">
+      <img src="assets/scheme-cryo.jpg" width="630" height="726" loading="lazy" alt="Схема: криотерапия, поток криогенного газа и обрабатываемая зона">
+    </div>
+    <p class="note">Это упрощённые схемы для понимания, а не анатомический атлас и не замена осмотра.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="in">
+    <div class="title"><h2>Наши <span>специалисты</span></h2></div>
+    <div class="car">
+      <div class="doc"><div class="media" data-media="doc-zaytsev">ВЗ</div><div class="cap"><p class="role">ЛОР-врач · 26 лет</p><h3>Зайцев Владимир Михайлович</h3><p>Кандидат медицинских наук, врач высшей категории. Руководитель клиники.</p></div></div>
+      <div class="doc"><div class="media" data-media="doc-bugaeva">ЛБ</div><div class="cap"><p class="role">Детский ЛОР-врач · 10 лет</p><h3>Бугаева Людмила Анатольевна</h3><p>Принимает детей.</p></div></div>
+      <div class="doc"><div class="media" data-media="doc-goryacheva">ПГ</div><div class="cap"><p class="role">ЛОР-врач · 3 года</p><h3>Горячева Полина Дмитриевна</h3><p>Принимает взрослых.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="clinic" class="tint">
+  <div class="in">
+    <div class="title"><h2>Как у нас <span>внутри</span></h2></div>
+    <div class="gal">
+      <div class="pic big" data-media="gallery-1"><span>Вывеска клиники<small>gallery-1 · широкое фото</small></span></div>
+      <div class="pic" data-media="gallery-2"><span>Кабинет<small>gallery-2</small></span></div>
+      <div class="pic" data-media="gallery-3"><span>Оборудование<small>gallery-3</small></span></div>
+      <div class="pic" data-media="gallery-4"><span>Эндоскопия<small>gallery-4</small></span></div>
+      <div class="pic" data-media="gallery-5"><span>Ресепшен<small>gallery-5</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="lic">
+  <div class="in">
+    <div class="title"><h2>Лицензии и <span>свидетельства</span></h2></div>
+    <p class="lede">Лицензия Департамента здравоохранения Москвы, санитарно-эпидемиологическое заключение, свидетельства о регистрации и постановке на налоговый учёт.</p>
+    <div class="lic scans">
+      <figure><a href="assets/doc-license-1.jpg" target="_blank" rel="noopener"><img src="assets/doc-license-1.jpg" alt="Лицензия, лист 1" width="760" height="1080" loading="lazy"></a><figcaption><b>Лицензия, лист 1</b><small>№ ЛО-77-01-011156 от 29.10.2015</small></figcaption></figure>
+      <figure><a href="assets/doc-license-2.jpg" target="_blank" rel="noopener"><img src="assets/doc-license-2.jpg" alt="Лицензия, лист 2" width="760" height="1080" loading="lazy"></a><figcaption><b>Лицензия, лист 2</b><small>Адрес и срок действия</small></figcaption></figure>
+      <figure><a href="assets/doc-license-app.jpg" target="_blank" rel="noopener"><img src="assets/doc-license-app.jpg" alt="Приложение к лицензии" width="760" height="1080" loading="lazy"></a><figcaption><b>Приложение к лицензии</b><small>Перечень работ и услуг</small></figcaption></figure>
+      <figure><a href="assets/doc-sanitary.jpg" target="_blank" rel="noopener"><img src="assets/doc-sanitary.jpg" alt="Санитарное заключение" width="760" height="1080" loading="lazy"></a><figcaption><b>Санитарное заключение</b><small>от 16.09.2015</small></figcaption></figure>
+      <figure><a href="assets/doc-reg.jpg" target="_blank" rel="noopener"><img src="assets/doc-reg.jpg" alt="Регистрация юридического лица" width="760" height="1080" loading="lazy"></a><figcaption><b>Регистрация юридического лица</b><small>ОГРН 1157746604685</small></figcaption></figure>
+      <figure><a href="assets/doc-tax.jpg" target="_blank" rel="noopener"><img src="assets/doc-tax.jpg" alt="Постановка на налоговый учёт" width="760" height="1080" loading="lazy"></a><figcaption><b>Постановка на налоговый учёт</b><small>ИНН 9705043070</small></figcaption></figure>
+    </div>
+    <p class="cnote">Нажмите на документ, чтобы открыть его крупно.</p>
+  </div>
+</section>
+
+<footer class="close" id="contacts">
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 C260 10 520 0 760 40 S1240 110 1440 30 L1440 120 L0 120Z"/></svg>
+  <div class="in">
+    <div class="cta-row"><h2>Ваше здоровье <em>в ваших руках</em></h2></div>
+    <div class="locs">
+      <div><h3>Адрес</h3><p>Москва, 5-й Монетчиковский переулок, 14<br>Метро «Павелецкая», 4 минуты пешком<br>Парковка муниципальная</p></div>
+      <div><h3>Телефоны</h3><b class="big">+7 (495) 642-45-25</b><b class="big">+7 (926) 384-40-04</b><p style="margin-top:6px">Telegram и WhatsApp: +7 (926) 384-40-04<br>doctor-zaytsev@yandex.ru</p></div>
+      <div><h3>Часы работы</h3><p>Ежедневно с 9:00 до 21:00</p><p style="margin-top:10px"><a href="https://wa.me/79263844004" target="_blank" rel="noopener" class="btn ghostw" style="padding:9px 18px;font-size:14px">WhatsApp</a> <a href="https://t.me/+79263844004" target="_blank" rel="noopener" class="btn ghostw" style="padding:9px 18px;font-size:14px">Telegram</a></p></div>
+    </div>
+    <div class="foot">
+      <div class="soc">
+        <a href="https://t.me/lor_klinika_zaytseva" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        <a href="https://vk.com/lormoscow" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009ZM6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></svg></a>
+        <a href="https://ok.ru/group/53717915664530" target="_blank" rel="noopener" aria-label="Одноклассники" title="Одноклассники"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a6.2 6.2 0 0 0-6.194 6.195 6.2 6.2 0 0 0 6.195 6.192 6.2 6.2 0 0 0 6.193-6.192A6.2 6.2 0 0 0 12.001 0zm0 3.63a2.567 2.567 0 0 1 2.565 2.565 2.568 2.568 0 0 1-2.564 2.564 2.568 2.568 0 0 1-2.565-2.564 2.567 2.567 0 0 1 2.565-2.564zM6.807 12.6a1.814 1.814 0 0 0-.91 3.35 11.611 11.611 0 0 0 3.597 1.49l-3.462 3.463a1.815 1.815 0 0 0 2.567 2.566L12 20.066l3.405 3.403a1.813 1.813 0 0 0 2.564 0c.71-.709.71-1.858 0-2.566l-3.462-3.462a11.593 11.593 0 0 0 3.596-1.49 1.814 1.814 0 1 0-1.932-3.073 7.867 7.867 0 0 1-8.34 0c-.318-.2-.674-.29-1.024-.278z"/></svg></a>
+        <a href="https://www.youtube.com/@lormoscow" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        <a href="https://rutube.ru/channel/5407449/" target="_blank" rel="noopener" aria-label="Rutube" title="Rutube"><span aria-hidden="true">RT</span></a>
+        <a href="https://zen.yandex.ru/id/5ab4a825fd96b102b0c8c3e2" target="_blank" rel="noopener" aria-label="Дзен" title="Дзен"><span aria-hidden="true">Д</span></a>
+        <a href="https://www.tiktok.com/@lor_vrach_zaytsev" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        <a href="https://likee.com/?pid=Genz&amp;c=Genz-link&amp;is_retargeting=true&amp;af_force_deeplink=true" target="_blank" rel="noopener" aria-label="Likee" title="Likee"><span aria-hidden="true">L</span></a>
+        <a href="https://tenchat.ru/lormoscow" target="_blank" rel="noopener" aria-label="TenChat" title="TenChat"><span aria-hidden="true">TC</span></a>
+        <a href="https://twitter.com/LorMoscow" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+        <a href="https://www.facebook.com/lormoscow" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+        <a href="https://www.threads.net/@lormoscow" target="_blank" rel="noopener" aria-label="Threads: @lormoscow" title="Threads: @lormoscow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg></a>
+        <a href="https://www.threads.net/@lor.zaytsev" target="_blank" rel="noopener" aria-label="Threads: @lor.zaytsev" title="Threads: @lor.zaytsev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg></a>
+        <a href="https://yandex.ru/search/?text=%D0%9B%D0%BE%D1%80+%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0+%D0%97%D0%B0%D0%B9%D1%86%D0%B5%D0%B2%D0%B0+5-%D0%B9+%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%BF%D0%B5%D1%80.%2C+14+%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8&amp;lr=213&amp;source=wizgeo-common-new_explicit&amp;oid=b%3A1042942028" target="_blank" rel="noopener" aria-label="Новости клиники в Яндексе" title="Новости клиники в Яндексе"><span aria-hidden="true">Я</span></a>
+      </div>
+      <small class="metanote">Facebook и Threads принадлежат компании Meta, признанной в России экстремистской организацией и запрещённой.</small>
+      <span>ООО «Клиника Доктора Зайцева», ОГРН 1157746604685, ИНН 9705043070 · <a href="https://dr-zaytsev.ru/" target="_blank" rel="noopener">dr-zaytsev.ru</a> · <a href="documents.html">Документы</a> · <a href="faq.html">Вопросы и ответы</a> · <a href="quality.html">Контроль качества</a> · <a href="tax.html">Налоговый вычет</a></span>
+    </div>
+    <div class="legal"><b>Имеются противопоказания. Необходима консультация специалиста.</b>
+      <small>Лицензия Департамента здравоохранения Москвы № ЛО-77-01-011156 от 29 октября 2015 года. Материалы страницы носят информационный характер.</small></div>
+  </div>
+</footer>
+</div>
+
+<div class="fab" id="ai">
+  <div class="aibub" id="aibub" hidden><b>Привет! Я Зайчик 🐰</b><span>Помогу выбрать врача и записаться. Скоро здесь будет ИИ-помощник.</span></div>
+  <button class="aibtn" id="aibtn" type="button" aria-label="ИИ-помощник" aria-expanded="false">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="22" cy="12" rx="6" ry="14" fill="#fff"/><ellipse cx="42" cy="12" rx="6" ry="14" fill="#fff"/><ellipse cx="22" cy="13" rx="3" ry="9" fill="#ffb3c7"/><ellipse cx="42" cy="13" rx="3" ry="9" fill="#ffb3c7"/><circle cx="32" cy="38" r="22" fill="#fff"/><circle cx="24" cy="36" r="3.2" fill="#0a2a78"/><circle cx="40" cy="36" r="3.2" fill="#0a2a78"/><circle cx="25" cy="35" r="1" fill="#fff"/><circle cx="41" cy="35" r="1" fill="#fff"/><ellipse cx="18" cy="44" rx="4" ry="2.6" fill="#ffb3c7"/><ellipse cx="46" cy="44" rx="4" ry="2.6" fill="#ffb3c7"/><path d="M28 43q4 4 8 0" stroke="#0a2a78" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="32" cy="41" r="1.6" fill="#ff8a1f"/></svg>
+    <span>Спросить помощника</span>
+  </button>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
